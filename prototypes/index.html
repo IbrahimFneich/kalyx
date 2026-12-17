@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalyx website · four looks</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="calyx/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&display=swap">
+<!--
+  The four Kalyx prototypes on one page.
+  calyx/, light/, paper/ and 3d/ next to this file are links to the four site folders
+  (../website, ../website-light, ../website-noir, ../website-3d).
+  Preview:  python3 -m http.server 8150   (in this folder), then http://localhost:8150
+  A card opens its look in the viewer below: a bar on top, the site in a frame under it.
+  The address after # is the look and the page, for example  #/paper/en/about.html
+-->
+<style>
+  :root { --ink: #2A0E16; --mute: #6A4C53; --burgundy: #6B1E33; --gold: #E3B23C; --ground: #FBF6F5; --line: rgba(42, 14, 22, .13); --bar: 52px; --ease: cubic-bezier(.16, 1, .3, 1); }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-family: "Alexandria", system-ui, sans-serif; font-weight: 350; line-height: 1.6; color: var(--ink); background: var(--ground); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; }
+  h1, h2, p, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  :focus-visible { outline: 2px solid var(--burgundy); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: var(--gold); color: var(--ink); }
+  .wrap { max-width: 1368px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 64px); }
+  .ico { width: 1.05em; height: 1.05em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ── the gallery ── */
+  .top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 48px; padding-block: clamp(36px, 6vw, 80px) clamp(28px, 4vw, 56px); }
+  .top img { height: 34px; width: auto; margin-bottom: clamp(20px, 3vw, 36px); }
+  h1 { font-size: clamp(2.1rem, 1.3rem + 3.2vw, 4rem); font-weight: 300; line-height: 1.06; letter-spacing: -.03em; }
+  .top p { max-width: 30em; color: var(--mute); font-size: clamp(1rem, .95rem + .3vw, 1.15rem); }
+  .looks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 5vw, 72px) clamp(24px, 3.5vw, 56px); padding-bottom: clamp(56px, 8vw, 112px); }
+  .look { display: grid; gap: 16px; align-content: start; }
+  .shot { position: relative; display: block; border-radius: 20px; overflow: clip; background: var(--tone); box-shadow: 0 34px 60px -44px rgba(42, 14, 22, .6), 0 0 0 1px var(--line); transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+  .shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+  .shot:hover, .shot:focus-visible { transform: translateY(-5px); box-shadow: 0 44px 70px -44px rgba(42, 14, 22, .7), 0 0 0 1px var(--line); }
+  .shot-enter { position: absolute; inset-inline-end: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: .5em; padding: 10px 18px; border-radius: 999px; background: var(--gold); color: var(--ink); font-size: .92rem; font-weight: 500; opacity: 0; transform: translateY(8px); transition: opacity .3s, transform .45s var(--ease); }
+  .shot:hover .shot-enter, .shot:focus-visible .shot-enter { opacity: 1; transform: none; }
+  .views { display: flex; flex-wrap: wrap; gap: 4px; }
+  .views button { font: inherit; font-size: .84rem; padding: 6px 12px; color: var(--mute); background: none; border: 0; border-radius: 999px; cursor: pointer; transition: background-color .25s, color .25s; }
+  .views button:hover { color: var(--ink); }
+  .views button[aria-pressed="true"] { background: rgba(107, 30, 51, .1); color: var(--burgundy); font-weight: 500; }
+  .meta { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px; align-items: start; }
+  .num { grid-row: span 3; font-size: clamp(3rem, 5vw, 4.4rem); font-weight: 200; line-height: .9; color: var(--burgundy); }
+  h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); font-weight: 500; line-height: 1.15; letter-spacing: -.02em; }
+  .idea { color: var(--ink); max-width: 30em; }
+  .traits { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 2px; color: var(--mute); font-size: .9rem; }
+  .traits li + li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin-inline-end: 18px; border-radius: 50%; background: var(--gold); vertical-align: middle; }
+  .go { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 48px; padding: .4em 1.5em; font-weight: 500; text-decoration: none; border: 1.5px solid var(--burgundy); border-radius: 999px; background: var(--burgundy); color: #fff; transition: background-color .25s, color .25s; }
+  .btn:hover { background: #4E1425; border-color: #4E1425; }
+  .btn--line { background: none; color: var(--burgundy); }
+  .btn--line:hover { background: var(--burgundy); color: #fff; }
+  .own { display: inline-flex; align-items: center; gap: .4em; font-size: .9rem; color: var(--mute); text-underline-offset: .22em; }
+  .own:hover { color: var(--burgundy); }
+  .foot { padding-block: 22px 40px; border-top: 1px solid var(--line); color: var(--mute); font-size: .9rem; }
+
+  /* ── the viewer: a bar, and the chosen look in a frame under it ── */
+  .viewer { position: fixed; inset: 0; z-index: 10; display: grid; grid-template-rows: var(--bar) minmax(0, 1fr); background: #1F0A10; }
+  .viewer[hidden] { display: none; }
+  .viewing body { overflow: hidden; }
+  .viewing .gallery { display: none; }
+  .bar { display: flex; align-items: center; gap: clamp(8px, 1.6vw, 24px); padding-inline: clamp(10px, 2vw, 24px); color: #F7E6E9; background: #1F0A10; font-size: .9rem; }
+  .bar a { text-decoration: none; }
+  .bar :focus-visible { outline-color: var(--gold); }
+  .back { display: inline-flex; align-items: center; gap: .5em; padding: 8px 12px; border-radius: 999px; white-space: nowrap; transition: background-color .25s; }
+  .back:hover { background: rgba(247, 230, 233, .12); }
+  .back .ico { transform: scaleX(-1); }
+  .tabs { display: flex; gap: 4px; margin-inline: auto; padding: 4px; border-radius: 999px; background: rgba(247, 230, 233, .09); }
+  .tabs a { display: inline-flex; align-items: center; gap: .5em; padding: 6px 16px; border-radius: 999px; white-space: nowrap; color: #DDBEC5; transition: background-color .25s, color .25s; }
+  .tabs a:hover { color: #fff; }
+  .tabs a[aria-current="true"] { background: var(--gold); color: var(--ink); font-weight: 500; }
+  .tabs b { font-weight: 600; }
+  .side { display: flex; align-items: center; gap: clamp(6px, 1.2vw, 16px); }
+  .side a { display: inline-flex; align-items: center; gap: .45em; padding: 7px 14px; border: 1px solid rgba(247, 230, 233, .22); border-radius: 999px; white-space: nowrap; transition: border-color .25s; }
+  .side a:hover { border-color: var(--gold); }
+  .viewer iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+
+  @media (max-width: 900px) {
+    .looks { grid-template-columns: minmax(0, 1fr); }
+    .back span, .side .own-label, .tabs a span { display: none; }
+    .tabs a { padding: 6px 13px; }
+    .side a { padding: 7px 11px; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
+</style>
+</head>
+<body>
+
+<main class="gallery">
+  <header class="wrap top">
+    <div>
+      <img src="calyx/assets/logo-on-light.svg" alt="Kalyx" width="114" height="34">
+      <h1>One website,<br>four looks.</h1>
+    </div>
+    <p>The same pages and the same words in each one. Open any look to browse it; the bar on top lets you jump to the same page in another look.</p>
+  </header>
+
+  <div class="wrap looks">
+
+    <article class="look" style="--tone: #6B1E33" data-key="calyx">
+      <a class="shot" href="#/calyx/en/index.html" aria-label="Open look 1, Calyx"><img src="shots/calyx-1.webp" alt="Look 1: a burgundy home page with the gold y of the logo holding a flower bud" width="1280" height="800"><span class="shot-enter" aria-hidden="true">Open <svg class="ico" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <div class="views" role="group" aria-label="Views of Calyx"><button type="button" aria-pressed="true" data-shot="shots/calyx-1.webp">Home</button><button type="button" aria-pressed="false" data-shot="shots/calyx-2.webp">The bloom</button><button type="button" aria-pressed="false" data-shot="shots/calyx-3.webp">Eight areas</button><button type="button" aria-pressed="false" data-shot="shots/calyx-4.webp">How we work</button></div>
+      <div class="meta"><p class="num" aria-hidden="true">1</p><h2>Calyx</h2>
+        <p class="idea">The logo's gold "y" holds a bud, and scrolling makes it bloom.</p>
+        <ul class="traits"><li>Burgundy ground</li><li>Light type</li><li>Flat botanical drawing</li></ul>
+        <div class="go"><a class="btn" href="#/calyx/en/index.html">Open in English</a><a class="btn btn--line" href="#/calyx/ar/index.html" lang="ar">العربية</a><a class="own" href="calyx/en/index.html" target="_blank" rel="noopener">On its own <svg class="ico" viewBox="0 0 24 24"><path d="M8 16L18 6M10 6h8v8"/></svg></a></div></div>
+    </article>
+
+    <article class="look" style="--tone: #FFFFFF" data-key="light">
+      <a class="shot" href="#/light/en/index.html" aria-label="Open look 2, Light"><img src="shots/light-1.webp" alt="Look 2: a white home page with a heavy headline and three gold chevrons on a burgundy tile" width="1280" height="800"><span class="shot-enter" aria-hidden="true">Open <svg class="ico" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <div class="views" role="group" aria-label="Views of Light"><button type="button" aria-pressed="true" data-shot="shots/light-1.webp">Home</button><button type="button" aria-pressed="false" data-shot="shots/light-2.webp">Sliding areas</button><button type="button" aria-pressed="false" data-shot="shots/light-3.webp">Three levels</button><button type="button" aria-pressed="false" data-shot="shots/light-4.webp">The line</button></div>
+      <div class="meta"><p class="num" aria-hidden="true">2</p><h2>Light</h2>
+        <p class="idea">White page, heavy type, three chevrons and panels that slide sideways.</p>
+        <ul class="traits"><li>White with colour tiles</li><li>Heavy type</li><li>Rounded tiles</li></ul>
+        <div class="go"><a class="btn" href="#/light/en/index.html">Open in English</a><a class="btn btn--line" href="#/light/ar/index.html" lang="ar">العربية</a><a class="own" href="light/en/index.html" target="_blank" rel="noopener">On its own <svg class="ico" viewBox="0 0 24 24"><path d="M8 16L18 6M10 6h8v8"/></svg></a></div></div>
+    </article>
+
+    <article class="look" style="--tone: #FAF5F0" data-key="paper">
+      <a class="shot" href="#/paper/en/index.html" aria-label="Open look 3, Paper"><img src="shots/paper-1.webp" alt="Look 3: a paper-coloured home page with a serif headline and the logo's y drawn in gold dots" width="1280" height="800"><span class="shot-enter" aria-hidden="true">Open <svg class="ico" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <div class="views" role="group" aria-label="Views of Paper"><button type="button" aria-pressed="true" data-shot="shots/paper-1.webp">Home</button><button type="button" aria-pressed="false" data-shot="shots/paper-2.webp">The bloom</button><button type="button" aria-pressed="false" data-shot="shots/paper-3.webp">Eight areas</button><button type="button" aria-pressed="false" data-shot="shots/paper-4.webp">Three levels</button></div>
+      <div class="meta"><p class="num" aria-hidden="true">3</p><h2>Paper</h2>
+        <p class="idea">Serif headlines, and 2,000 dots that regroup into a new figure for each chapter.</p>
+        <ul class="traits"><li>Paper ground</li><li>Serif headlines</li><li>Moving dots</li></ul>
+        <div class="go"><a class="btn" href="#/paper/en/index.html">Open in English</a><a class="btn btn--line" href="#/paper/ar/index.html" lang="ar">العربية</a><a class="own" href="paper/en/index.html" target="_blank" rel="noopener">On its own <svg class="ico" viewBox="0 0 24 24"><path d="M8 16L18 6M10 6h8v8"/></svg></a></div></div>
+    </article>
+
+    <article class="look" style="--tone: #6B1E33" data-key="3d">
+      <a class="shot" href="#/3d/en/index.html" aria-label="Open look 4, 3D"><img src="shots/3d-1.webp" alt="Look 4: a burgundy home page with the logo's y as a gold 3D sculpture holding a pink bud" width="1280" height="800"><span class="shot-enter" aria-hidden="true">Open <svg class="ico" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+      <div class="views" role="group" aria-label="Views of 3D"><button type="button" aria-pressed="true" data-shot="shots/3d-1.webp">Home</button><button type="button" aria-pressed="false" data-shot="shots/3d-2.webp">The bloom</button><button type="button" aria-pressed="false" data-shot="shots/3d-3.webp">Eight areas</button><button type="button" aria-pressed="false" data-shot="shots/3d-4.webp">Our work</button></div>
+      <div class="meta"><p class="num" aria-hidden="true">4</p><h2>3D</h2>
+        <p class="idea">The "y" as a gold 3D sculpture. Petals open in 3D and the page changes colour with the flower.</p>
+        <ul class="traits"><li>Burgundy, then rose, then paper</li><li>Soft sans type</li><li>three.js</li></ul>
+        <div class="go"><a class="btn" href="#/3d/en/index.html">Open in English</a><a class="btn btn--line" href="#/3d/ar/index.html" lang="ar">العربية</a><a class="own" href="3d/en/index.html" target="_blank" rel="noopener">On its own <svg class="ico" viewBox="0 0 24 24"><path d="M8 16L18 6M10 6h8v8"/></svg></a></div></div>
+    </article>
+
+  </div>
+  <footer class="wrap foot"><p>Words in [square brackets] inside the looks are placeholders waiting for real figures, names and contact details.</p></footer>
+</main>
+
+<div class="viewer" id="viewer" hidden>
+  <header class="bar">
+    <a class="back" href="./" data-back><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>All four</span></a>
+    <nav class="tabs" aria-label="Looks">
+      <a href="#/calyx/en/index.html" data-key="calyx"><b>1</b><span>Calyx</span></a>
+      <a href="#/light/en/index.html" data-key="light"><b>2</b><span>Light</span></a>
+      <a href="#/paper/en/index.html" data-key="paper"><b>3</b><span>Paper</span></a>
+      <a href="#/3d/en/index.html" data-key="3d"><b>4</b><span>3D</span></a>
+    </nav>
+    <div class="side">
+      <a href="#" data-lang lang="ar">العربية</a>
+      <a href="#" data-own target="_blank" rel="noopener" aria-label="Open this look on its own in a new tab"><span class="own-label">On its own</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L18 6M10 6h8v8"/></svg></a>
+    </div>
+  </header>
+  <iframe id="frame" title="Prototype"></iframe>
+</div>
+
+<script>
+(() => {
+  const NAMES = { calyx: 'Calyx', light: 'Light', paper: 'Paper', '3d': '3D' };
+  const root = document.documentElement;
+  const viewer = document.getElementById('viewer');
+  const frame = document.getElementById('frame');
+  const here = location.pathname.replace(/[^/]*$/, ''); // the folder this page is in
+  let now = null; // { key, path } of the look and page in the frame
+
+  // Gallery: the small tabs under a preview switch its picture.
+  document.querySelectorAll('.look').forEach((look) => {
+    const img = look.querySelector('.shot img');
+    look.querySelectorAll('.views button').forEach((b) => {
+      const pick = () => {
+        img.src = b.dataset.shot;
+        look.querySelectorAll('.views button').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      };
+      b.addEventListener('click', pick);
+      b.addEventListener('pointerenter', pick);
+    });
+  });
+
+  const route = () => {
+    const m = location.hash.match(/^#\/([^/]+)\/(.+)$/);
+    return m && NAMES[m[1]] ? { key: m[1], path: m[2] } : null;
+  };
+  const other = (path) => path.replace(/^(en|ar)\//, (s, l) => (l === 'en' ? 'ar/' : 'en/'));
+  const paint = () => {
+    viewer.querySelectorAll('.tabs a').forEach((a) => {
+      a.href = `#/${a.dataset.key}/${now.path}`; // the same page in each look
+      a.setAttribute('aria-current', String(a.dataset.key === now.key));
+    });
+    const lang = viewer.querySelector('[data-lang]');
+    const arabic = now.path.startsWith('ar/');
+    lang.href = `#/${now.key}/${other(now.path)}`;
+    lang.textContent = arabic ? 'English' : 'العربية';
+    lang.lang = arabic ? 'en' : 'ar';
+    viewer.querySelector('[data-own]').href = `${now.key}/${now.path}`;
+    frame.title = `Look ${Object.keys(NAMES).indexOf(now.key) + 1}, ${NAMES[now.key]}`;
+    document.title = `${NAMES[now.key]} · Kalyx, four looks`;
+  };
+  const show = () => {
+    const r = route();
+    if (!r) {
+      viewer.hidden = true;
+      root.classList.remove('viewing');
+      if (now) frame.contentWindow.location.replace('about:blank'); // stop the look that was running
+      now = null;
+      document.title = 'Kalyx website · four looks';
+      return;
+    }
+    viewer.hidden = false;
+    root.classList.add('viewing');
+    let showing = '';
+    try { showing = frame.contentWindow.location.pathname; } catch (e) { /* not loaded yet */ }
+    if (showing !== here + r.key + '/' + r.path) frame.contentWindow.location.replace(here + r.key + '/' + r.path);
+    now = r;
+    paint();
+  };
+  // When the visitor follows a link inside the look, the address and the bar follow.
+  frame.addEventListener('load', () => {
+    let path = '';
+    try { path = frame.contentWindow.location.pathname; } catch (e) { return; }
+    if (!path.startsWith(here) || viewer.hidden) return;
+    const rel = path.slice(here.length), cut = rel.indexOf('/');
+    const key = rel.slice(0, cut), page = rel.slice(cut + 1) || 'index.html';
+    if (!NAMES[key]) return;
+    now = { key, path: page };
+    history.replaceState(null, '', `#/${key}/${page}`);
+    paint();
+  });
+  viewer.querySelector('[data-back]').addEventListener('click', (e) => {
+    e.preventDefault();
+    history.pushState(null, '', here);
+    show();
+  });
+  addEventListener('hashchange', show);
+  addEventListener('popstate', show);
+  addEventListener('keydown', (e) => {
+    if (viewer.hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'Escape') viewer.querySelector('[data-back]').click();
+    const key = Object.keys(NAMES)[+e.key - 1]; // 1 to 4 switch looks
+    if (key && now) location.hash = `#/${key}/${now.path}`;
+  });
+  show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+
+# Built by build.py in each look. The deploy workflow builds them again, so they stay out of git.
+/website*/en/
+/website*/ar/
+/website*/index.html
+/website*/404.html
+/_site/
+
+# Screens captured while reviewing the design
+**/.impeccable/review/
+
+# The client's working documents (copy, catalog, logo files) stay on this computer
+/*.docx
+/*.pdf
+/*.jpeg
