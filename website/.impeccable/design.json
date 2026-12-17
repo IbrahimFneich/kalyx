@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T23:32:35+00:00",
+  "title": "Design System: Kalyx",
+  "extensions": {
+    "colorMeta": {
+      "burgundy": {
+        "role": "primary",
+        "displayName": "Kalyx Burgundy",
+        "canonical": "oklch(36.4% 0.110 8.0)",
+        "tonalRamp": [
+          "#1E0007",
+          "#49001A",
+          "#6D2034",
+          "#904052",
+          "#B46071",
+          "#D88191",
+          "#FFA8B7",
+          "#FEE8EB"
+        ]
+      },
+      "burgundy-deep": {
+        "role": "primary",
+        "displayName": "Deep Burgundy",
+        "canonical": "oklch(30.7% 0.094 6.3)",
+        "tonalRamp": [
+          "#1D0007",
+          "#46061D",
+          "#672738",
+          "#894555",
+          "#AC6574",
+          "#D18595",
+          "#F9ABBA",
+          "#FEE8EC"
+        ]
+      },
+      "burgundy-soft": {
+        "role": "primary",
+        "displayName": "Soft Burgundy",
+        "canonical": "oklch(45.6% 0.124 3.2)",
+        "tonalRamp": [
+          "#1D0009",
+          "#47021F",
+          "#701839",
+          "#943A57",
+          "#B85B76",
+          "#DD7C97",
+          "#FEA7BD",
+          "#FEE8ED"
+        ]
+      },
+      "wine": {
+        "role": "primary",
+        "displayName": "Wine",
+        "canonical": "oklch(23.8% 0.069 5.5)",
+        "tonalRamp": [
+          "#1D0008",
+          "#3E131F",
+          "#5E2F3A",
+          "#7F4D58",
+          "#A16C77",
+          "#C48D98",
+          "#ECB2BE",
+          "#FEE8EC"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Calyx Gold",
+        "canonical": "oklch(78.8% 0.141 85.2)",
+        "tonalRamp": [
+          "#110A00",
+          "#302200",
+          "#513C05",
+          "#76590C",
+          "#9C7714",
+          "#C6960C",
+          "#EEBC48",
+          "#FFEDC7"
+        ]
+      },
+      "gold-hi": {
+        "role": "secondary",
+        "displayName": "Bright Gold",
+        "canonical": "oklch(85.6% 0.124 88.3)",
+        "tonalRamp": [
+          "#110A00",
+          "#2E2201",
+          "#503D03",
+          "#745A06",
+          "#9A780C",
+          "#BE9934",
+          "#E5BF5E",
+          "#FEEDC3"
+        ]
+      },
+      "gold-ink": {
+        "role": "secondary",
+        "displayName": "Gold Ink",
+        "canonical": "oklch(51.6% 0.102 80.0)",
+        "tonalRamp": [
+          "#120900",
+          "#312101",
+          "#543A03",
+          "#7A5608",
+          "#9D762D",
+          "#C09750",
+          "#E7BD76",
+          "#FFECCD"
+        ]
+      },
+      "petal-blush": {
+        "role": "tertiary",
+        "displayName": "Petal Blush (innermost petal)",
+        "canonical": "oklch(96.1% 0.015 7.5)",
+        "tonalRamp": [
+          "#11090A",
+          "#2B2123",
+          "#473D3E",
+          "#665A5C",
+          "#867A7B",
+          "#A89B9D",
+          "#CEC0C2",
+          "#F8EAEC"
+        ]
+      },
+      "petal-blush-2": {
+        "role": "tertiary",
+        "displayName": "Petal Blush 2",
+        "canonical": "oklch(89.3% 0.038 3.5)",
+        "tonalRamp": [
+          "#180409",
+          "#331C22",
+          "#51373D",
+          "#71555B",
+          "#92747B",
+          "#B4959C",
+          "#DBBAC1",
+          "#FEE8ED"
+        ]
+      },
+      "petal-2": {
+        "role": "tertiary",
+        "displayName": "Petal 2",
+        "canonical": "oklch(85.0% 0.050 2.2)",
+        "tonalRamp": [
+          "#1B0209",
+          "#371922",
+          "#56343D",
+          "#76525B",
+          "#97717B",
+          "#BA929C",
+          "#E1B7C1",
+          "#FEE8ED"
+        ]
+      },
+      "petal-3": {
+        "role": "tertiary",
+        "displayName": "Petal 3",
+        "canonical": "oklch(77.6% 0.073 3.5)",
+        "tonalRamp": [
+          "#1D0009",
+          "#3F1120",
+          "#5F2E3C",
+          "#804C59",
+          "#A26B79",
+          "#C68C99",
+          "#EEB1BF",
+          "#FFE8EC"
+        ]
+      },
+      "petal-4": {
+        "role": "tertiary",
+        "displayName": "Petal 4 (outer petal)",
+        "canonical": "oklch(70.9% 0.088 2.8)",
+        "tonalRamp": [
+          "#1E0009",
+          "#440A20",
+          "#64293B",
+          "#864759",
+          "#A96678",
+          "#CD8799",
+          "#F5ACBF",
+          "#FFE8ED"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Rose Paper",
+        "canonical": "oklch(98.0% 0.005 17.2)",
+        "tonalRamp": [
+          "#0D0A0A",
+          "#272323",
+          "#423F3F",
+          "#615C5C",
+          "#807C7C",
+          "#A29D9D",
+          "#C7C3C3",
+          "#F2EDED"
+        ]
+      },
+      "petal-1": {
+        "role": "neutral",
+        "displayName": "Petal Wash",
+        "canonical": "oklch(94.9% 0.012 4.8)",
+        "tonalRamp": [
+          "#10090A",
+          "#292223",
+          "#463D3F",
+          "#645B5D",
+          "#847A7C",
+          "#A69B9D",
+          "#CCC1C3",
+          "#F6EBED"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(23.3% 0.058 4.8)",
+        "tonalRamp": [
+          "#1D0108",
+          "#3A1720",
+          "#59323C",
+          "#7A5059",
+          "#9B6F79",
+          "#BE909A",
+          "#E6B5BF",
+          "#FFE8EC"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(43.9% 0.053 0.1)",
+        "tonalRamp": [
+          "#1B020A",
+          "#381823",
+          "#57343E",
+          "#77515C",
+          "#99707C",
+          "#BB919D",
+          "#E2B6C2",
+          "#FEE8EE"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "On Dark",
+        "canonical": "oklch(95.9% 0.013 5.8)",
+        "tonalRamp": [
+          "#10090A",
+          "#2A2123",
+          "#463D3F",
+          "#655B5C",
+          "#857A7C",
+          "#A69B9D",
+          "#CCC1C3",
+          "#F7EBED"
+        ]
+      },
+      "on-dark-2": {
+        "role": "neutral",
+        "displayName": "On Dark Muted",
+        "canonical": "oklch(82.9% 0.043 1.3)",
+        "tonalRamp": [
+          "#19040A",
+          "#351B23",
+          "#53363E",
+          "#73545C",
+          "#94737B",
+          "#B6949D",
+          "#DDB9C2",
+          "#FEE8ED"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5D",
+          "#7D7D7D",
+          "#9E9E9E",
+          "#C4C4C4",
+          "#EEEEEE"
+        ]
+      },
+      "danger": {
+        "role": "neutral",
+        "displayName": "Danger",
+        "canonical": "oklch(46.2% 0.172 20.1)",
+        "tonalRamp": [
+          "#1E0003",
+          "#4A010D",
+          "#7B011C",
+          "#A91E32",
+          "#D04751",
+          "#F76A70",
+          "#FDABAA",
+          "#FFE8E8"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(107, 30, 51, .17)"
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Rule on dark",
+        "canonical": "rgba(250, 238, 240, .2)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page-head h1 and closing-band h2."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section h2."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Large reading paragraphs, quotes, vision and mission."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Row titles (levels, values, details, why, FAQ)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Sentence under a heading; stage text."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running Latin text."
+      },
+      "body-ar": {
+        "displayName": "Body Ar",
+        "purpose": "Running Arabic text: weight 400, line-height 1.95, no tracking."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Wide-tracked uppercase label; it is the heading or term, never an eyebrow."
+      },
+      "label-ar": {
+        "displayName": "Label Ar",
+        "purpose": "Arabic label: larger and heavier, no tracking, no case change."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Level, stage and figure numbers."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "header-stuck",
+        "value": "0 14px 30px -20px rgba(22, 4, 10, .8)",
+        "purpose": "Header after the page scrolls past 8px, with the burgundy-deep background."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 0 0 3px rgba(227, 178, 60, .55)",
+        "purpose": "Gold glow on focused form fields, with a burgundy border."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All movement: sepal corner swap (.45s), nav underline (.35s), card fill (.4s), FAQ open (.45s)."
+      },
+      {
+        "name": "colour-change",
+        "value": ".25s",
+        "purpose": "Colour and border-colour transitions."
+      },
+      {
+        "name": "entrance-rise",
+        "value": "rise 1.3s var(--ease) .1s",
+        "purpose": "Hero flower, first viewport only."
+      },
+      {
+        "name": "entrance-settle",
+        "value": "settle 1s var(--ease)",
+        "purpose": "Hero headline, lead and actions, first viewport only (actions delayed .12s)."
+      },
+      {
+        "name": "view-transition",
+        "value": ".28s",
+        "purpose": "Cross-document root crossfade; the header keeps its place (view-transition-name: site-head)."
+      },
+      {
+        "name": "scene-smoothing",
+        "value": "0.16 per frame, cubic in-out per range",
+        "purpose": "app.js eases --p toward its target and maps each data-ranges entry name:from:to to an eased 0..1 variable."
+      },
+      {
+        "name": "scene-modes",
+        "value": "exit | pin | center | enter",
+        "purpose": "exit: hero --tease; pin: home bloom (a, bloom, recede, b, end; section 360vh, sticky stage); center: How We Work plant (--g = --p * 7, parts shown by clamp(0, g - k, 1)); enter: areas wheel --open (sepal stagger --i * .13)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "no .fx class; animation and transition durations .01ms",
+        "purpose": "Scenes, pinning, stage dimming and entrances switch off; drawings render finished."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "1240px"
+      },
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "single-column",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "The primary action (Request a consultation) on burgundy grounds and in the header. The sepal corner pair turns over on hover.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-btn ds-btn-gold\" href=\"#\">Request a consultation</a></div>",
+      "css": ".ds-dark { background: var(--burgundy, #6B1E33); padding: 32px; } .ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .7em 1.55em; font-family: Alexandria, system-ui, sans-serif; font-size: .95rem; font-weight: 500; line-height: 1.25; text-decoration: none; border: 1px solid transparent; cursor: pointer; border-radius: 3px; border-start-start-radius: 18px; border-end-end-radius: 18px; transition: background-color .25s, color .25s, border-radius .45s cubic-bezier(.16, 1, .3, 1); } .ds-btn:hover { border-radius: 18px; border-start-start-radius: 3px; border-end-end-radius: 3px; } .ds-btn:focus-visible { outline: 2px solid var(--gold, #E3B23C); outline-offset: 3px; } .ds-btn-gold { background: var(--gold, #E3B23C); color: var(--wine, #380D1A); } .ds-btn-gold:hover { background: var(--gold-hi, #F1CB6A); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The secondary action on burgundy: a currentColor outline with the same sepal corner.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-btn ds-btn-ghost\" href=\"#\">View our services</a></div>",
+      "css": ".ds-dark { background: var(--burgundy, #6B1E33); color: var(--on-dark, #FAEEF0); padding: 32px; } .ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .7em 1.55em; font-family: Alexandria, system-ui, sans-serif; font-size: .95rem; font-weight: 500; line-height: 1.25; text-decoration: none; color: inherit; border: 1px solid currentColor; background: transparent; border-radius: 3px; border-start-start-radius: 18px; border-end-end-radius: 18px; transition: background-color .25s, border-radius .45s cubic-bezier(.16, 1, .3, 1); } .ds-btn-ghost:hover { background: rgba(250, 238, 240, .12); border-radius: 18px; border-start-start-radius: 3px; border-end-end-radius: 3px; } .ds-btn-ghost:focus-visible { outline: 2px solid var(--gold, #E3B23C); outline-offset: 3px; }"
+    },
+    {
+      "name": "Burgundy Button",
+      "kind": "button",
+      "refersTo": "button-burgundy",
+      "description": "Form submit on light grounds.",
+      "html": "<button class=\"ds-btn-burgundy\" type=\"button\">Send request</button>",
+      "css": ".ds-btn-burgundy { min-height: 50px; padding: .7em 1.55em; font-family: Alexandria, system-ui, sans-serif; font-size: .95rem; font-weight: 500; line-height: 1.25; background: var(--burgundy, #6B1E33); color: #fff; border: 1px solid transparent; cursor: pointer; border-radius: 3px; border-start-start-radius: 18px; border-end-end-radius: 18px; transition: background-color .25s, border-radius .45s cubic-bezier(.16, 1, .3, 1); } .ds-btn-burgundy:hover { background: var(--burgundy-deep, #541528); border-radius: 18px; border-start-start-radius: 3px; border-end-end-radius: 3px; } .ds-btn-burgundy:focus-visible { outline: 2px solid var(--burgundy, #6B1E33); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field: white fill, burgundy hairline, sepal corner 14/2, gold focus glow, fixed-height error line.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-f\">Full name</label><input id=\"ds-f\" type=\"text\"><p class=\"ds-err\"></p></div>",
+      "css": ".ds-field { font-family: Alexandria, system-ui, sans-serif; color: var(--ink, #33101A); max-width: 360px; } .ds-field label { display: block; margin-bottom: 8px; font-size: .9rem; font-weight: 500; } .ds-field input { display: block; width: 100%; box-sizing: border-box; min-height: 52px; padding: 13px 15px; font: inherit; color: var(--ink, #33101A); background: #fff; border: 1px solid rgba(107, 30, 51, .4); border-radius: 2px; border-start-start-radius: 14px; border-end-end-radius: 14px; caret-color: var(--burgundy, #6B1E33); transition: border-color .2s, box-shadow .2s; } .ds-field input:hover { border-color: var(--burgundy, #6B1E33); } .ds-field input:focus { outline: none; border-color: var(--burgundy, #6B1E33); box-shadow: 0 0 0 3px rgba(227, 178, 60, .55); } .ds-field input[aria-invalid=\"true\"] { border-color: var(--danger, #A3162D); } .ds-err { margin: 5px 0 0; min-height: 1.5em; font-size: .85rem; line-height: 1.5; color: var(--danger, #A3162D); }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Work-page area filter: full-width ruled rows, gold-ink number, burgundy fill when pressed.",
+      "html": "<ul class=\"ds-chips\"><li><button class=\"ds-chip\" type=\"button\" aria-pressed=\"true\"><span>1</span> Strategy and Governance</button></li><li><button class=\"ds-chip\" type=\"button\" aria-pressed=\"false\"><span>2</span> Operations</button></li></ul>",
+      "css": ".ds-chips { list-style: none; margin: 0; padding: 0; max-width: 320px; border-top: 1px solid var(--burgundy, #6B1E33); } .ds-chip { display: grid; grid-template-columns: 1.7em minmax(0, 1fr); width: 100%; padding: 9px 10px; font-family: Alexandria, system-ui, sans-serif; font-size: .9rem; line-height: 1.45; text-align: start; color: var(--ink, #33101A); background: none; border: 0; border-bottom: 1px solid rgba(107, 30, 51, .17); cursor: pointer; transition: background-color .25s, color .25s; } .ds-chip span { font-weight: 600; color: var(--gold-ink, #86600F); } .ds-chip:hover { color: var(--burgundy, #6B1E33); } .ds-chip:focus-visible { outline: 2px solid var(--burgundy, #6B1E33); outline-offset: 3px; } .ds-chip[aria-pressed=\"true\"] { background: var(--burgundy, #6B1E33); color: #fff; } .ds-chip[aria-pressed=\"true\"] span { color: var(--gold, #E3B23C); }"
+    },
+    {
+      "name": "Case Card",
+      "kind": "card",
+      "refersTo": "case-card",
+      "description": "Sepal-cornered case panel (40/4). The whole card turns burgundy on hover or focus.",
+      "html": "<a class=\"ds-case\" href=\"#\"><h3>Retail chain</h3><p class=\"ds-case-areas\">Operations; Digital Solutions</p><p class=\"ds-case-result\">Fewer inventory discrepancies within a year</p><span class=\"ds-more\">Read the case <svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
+      "css": ".ds-case { --fg2: var(--ink-2, #6B4651); --line: rgba(107, 30, 51, .17); --acc: var(--burgundy, #6B1E33); display: grid; gap: 6px; max-width: 380px; padding: clamp(22px, 2.4vw, 34px); font-family: Alexandria, system-ui, sans-serif; font-weight: 350; line-height: 1.7; color: var(--ink, #33101A); background: var(--petal-1, #F6EBED); text-decoration: none; border-radius: 4px; border-start-start-radius: 40px; border-end-end-radius: 40px; transition: background-color .4s cubic-bezier(.16, 1, .3, 1), color .4s cubic-bezier(.16, 1, .3, 1); } .ds-case h3 { margin: 0; font-size: 1.4rem; font-weight: 400; line-height: 1.18; } .ds-case p { margin: 0; } .ds-case-areas { font-size: .9rem; color: var(--fg2); } .ds-case-result { margin-top: 20px !important; padding-top: 20px; border-top: 1px solid var(--line); font-size: 1.08rem; } .ds-more { display: inline-flex; align-items: center; gap: .55em; justify-self: start; margin-top: 18px; padding-bottom: 4px; font-weight: 500; color: var(--acc); border-bottom: 1px solid currentColor; } .ds-ico { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: translate .3s cubic-bezier(.16, 1, .3, 1); } .ds-case:is(:hover, :focus-visible) { --fg2: var(--on-dark-2, #E0BCC5); --line: rgba(250, 238, 240, .2); --acc: var(--gold, #E3B23C); background: var(--burgundy, #6B1E33); color: var(--on-dark, #FAEEF0); } .ds-case:focus-visible { outline: 2px solid var(--burgundy, #6B1E33); outline-offset: 3px; } .ds-case:hover .ds-ico { translate: 5px 0; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "site-header",
+      "description": "Burgundy header: links with a gold underline that grows from the start edge, a sepal-cornered language switch, and the gold button.",
+      "html": "<header class=\"ds-head\"><span class=\"ds-logo\">kal<b>y</b>x</span><nav class=\"ds-nav\"><a class=\"ds-nav-link\" href=\"#\" aria-current=\"page\">Home</a><a class=\"ds-nav-link\" href=\"#\">Services</a><a class=\"ds-nav-link\" href=\"#\">Contact Us</a><a class=\"ds-lang\" href=\"#\" lang=\"ar\">العربية</a></nav></header>",
+      "css": ".ds-head { display: flex; align-items: center; gap: 24px; height: 76px; padding: 0 32px; font-family: Alexandria, system-ui, sans-serif; background: var(--burgundy, #6B1E33); color: var(--on-dark, #FAEEF0); } .ds-logo { font-size: 1.8rem; font-weight: 600; } .ds-logo b { color: var(--gold, #E3B23C); } .ds-nav { display: flex; align-items: center; gap: 24px; margin-inline-start: auto; } .ds-nav-link { position: relative; padding-block: 8px; font-size: .9rem; color: inherit; text-decoration: none; } .ds-nav-link::after { content: \"\"; position: absolute; inset-inline: 0; bottom: 2px; height: 2px; background: var(--gold, #E3B23C); transform: scaleX(0); transform-origin: left; transition: transform .35s cubic-bezier(.16, 1, .3, 1); } .ds-nav-link:hover::after, .ds-nav-link[aria-current]::after { transform: scaleX(1); } .ds-nav-link:focus-visible, .ds-lang:focus-visible { outline: 2px solid var(--gold, #E3B23C); outline-offset: 3px; } .ds-lang { font-size: .88rem; color: inherit; text-decoration: none; padding: 7px 14px; border: 1px solid rgba(250, 238, 240, .2); border-radius: 2px; border-start-start-radius: 12px; border-end-end-radius: 12px; transition: border-color .25s; } .ds-lang:hover { border-color: var(--gold, #E3B23C); }"
+    },
+    {
+      "name": "Sepal Marker List",
+      "kind": "custom",
+      "refersTo": "sepal-marker",
+      "description": "Structure marks on light grounds: a small gold sepal square (11/2) on a hairline, used for levels, figures, signs and tick lists.",
+      "html": "<ul class=\"ds-ticks\"><li>A clear plan for the next three years</li><li>Roles and decisions written down</li></ul>",
+      "css": ".ds-ticks { list-style: none; margin: 0; padding: 0; max-width: 420px; font-family: Alexandria, system-ui, sans-serif; font-weight: 350; color: var(--ink, #33101A); } .ds-ticks li { position: relative; padding: 13px 0; padding-inline-start: 34px; border-bottom: 1px solid rgba(107, 30, 51, .17); } .ds-ticks li::before { content: \"\"; position: absolute; inset-inline-start: 0; top: 1.1em; width: 16px; height: 16px; background: var(--gold, #E3B23C); border-radius: 2px; border-start-start-radius: 10px; border-end-end-radius: 10px; }"
+    },
+    {
+      "name": "Placeholder Slot",
+      "kind": "custom",
+      "refersTo": "slot",
+      "description": "Bracketed client data stays visible: a gold marker on light, a dashed gold underline on any burgundy ground.",
+      "html": "<p class=\"ds-slot-light\">Founded in <span class=\"ds-slot\" title=\"Pending client data\">[year]</span> in <span class=\"ds-slot\" title=\"Pending client data\">[city]</span>.</p><p class=\"ds-slot-dark\">Call us on <span class=\"ds-slot\" title=\"Pending client data\">[phone]</span></p>",
+      "css": ".ds-slot-light, .ds-slot-dark { margin: 0; padding: 16px 20px; font-family: Alexandria, system-ui, sans-serif; font-weight: 350; } .ds-slot-light { background: var(--paper, #FCF7F7); color: var(--ink, #33101A); } .ds-slot-dark { background: var(--burgundy, #6B1E33); color: var(--on-dark, #FAEEF0); } .ds-slot { cursor: help; } .ds-slot-light .ds-slot { background: linear-gradient(transparent 56%, rgba(227, 178, 60, .5) 0); } .ds-slot-dark .ds-slot { border-bottom: 1px dashed var(--gold, #E3B23C); }"
+    },
+    {
+      "name": "Contact Details Panel",
+      "kind": "card",
+      "refersTo": "details-panel",
+      "description": "Petal-wash panel with the large sepal corner (48/4) and hairline rows.",
+      "html": "<aside class=\"ds-details\"><h2>Contact details</h2><dl><div><dt>Email</dt><dd><span class=\"ds-slot\">[email]</span></dd></div><div><dt>Phone</dt><dd><span class=\"ds-slot\">[phone]</span></dd></div></dl></aside>",
+      "css": ".ds-details { max-width: 340px; padding: clamp(24px, 3vw, 40px); font-family: Alexandria, system-ui, sans-serif; font-weight: 350; color: var(--ink, #33101A); background: var(--petal-1, #F6EBED); border-radius: 4px; border-start-start-radius: 48px; border-end-end-radius: 48px; } .ds-details h2 { margin: 0 0 12px; font-size: 1.2rem; font-weight: 600; } .ds-details dl { margin: 0; } .ds-details dl div { padding-block: 14px; border-top: 1px solid rgba(107, 30, 51, .17); } .ds-details dt { font-size: .82rem; color: var(--ink-2, #6B4651); } .ds-details dd { margin: 0; } .ds-slot { background: linear-gradient(transparent 56%, rgba(227, 178, 60, .5) 0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calyx",
+    "overview": "**Creative North Star: \"The Calyx\"**\n\nThe site is the calyx. The gold y from the Kalyx logo is drawn as the calyx it is named after: a gold structure that holds a rose bud. Scrolling opens the bud while the gold stays still. The client's business is the bloom, and Kalyx is the structure underneath it. Every visual decision in the build follows from that picture. Burgundy fields are the ground. Gold is the structure. Rose tints are the petals. One typeface, Alexandria, sets both languages.\n\nThe structure is a standard company site: header, hero, sections, cases, contact form, footer. There is one creative idea, and scroll position carries it. Four scroll scenes grow drawings: the bud opening in the hero and in the pinned bloom scene, the eight-sepal wheel opening, and the plant growing through seven stages. The only timed entrance runs on the first viewport when the page loads. There are no photographs and no icon-card rows. Every illustration is an inline SVG built by `build.py` from one y path, one sepal path and one petal function.\n\nDensity is calm. Sections use a lot of vertical space, headings are light and large, and body text has generous line height. Rows are divided by hairline rules, not by bordered boxes. The few filled panels (case cards, contact details, drawing panels, notes, messages) all have the sepal corner.",
+    "keyCharacteristics": [
+      "Burgundy owns the large fields: hero, bloom scene, page heads, closing band, header. Wine owns the footer.",
+      "Gold is the calyx and the structure marks. As text it appears only on burgundy grounds.",
+      "Light sections use a rose-tinted white, never cream.",
+      "One family, Alexandria, at weight 300 for display sizes and 350 for Latin body text. Arabic body text uses 400 and never gets letter-spacing.",
+      "The sepal corner: one diagonal pair of large radii, written with logical properties so it mirrors in RTL.",
+      "Scroll drives growth. Without JavaScript, or with reduced motion, every drawing shows its finished state."
+    ],
+    "rules": [
+      {
+        "name": "The Gold Holds Rule",
+        "body": "Gold is structure, not decoration. Use it for the calyx, for structure marks (rules, sepal markers, the nav underline, the outlined y), for the primary action, and for emphasis text on burgundy. Gold is never a section background, and it never carries text on a light ground: gold on paper is 1.85:1. When gold has to read on light, use gold-ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Rose Not Cream Rule",
+        "body": "Light grounds are rose-tinted (paper, petal-1). Do not introduce a warm cream or a neutral grey ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The Burgundy Field Rule",
+        "body": "Large fields are burgundy, burgundy-deep or wine. A dark section always gets the on-dark context: text in on-dark and on-dark-2, and gold for accents and focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Tracking In Arabic Rule",
+        "body": "Arabic never gets letter-spacing. The stylesheet enforces this with `:lang(ar) * { letter-spacing: 0 !important }`. Arabic labels are not uppercased. Instead they move to 0.88rem (0.9rem for case fact terms) at weight 600.",
+        "section": "typography"
+      },
+      {
+        "name": "The Taller Arabic Line Rule",
+        "body": "Arabic sets with more line height: body 1.95 at weight 400, headings 1.5, the hero headline 1.32, page h1 1.4, statements 1.8, and the bloom lines 1.5. Any new text style needs a `:lang(ar)` line height.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Is A Heading Rule",
+        "body": "The wide-tracked label is the heading or the term itself. It is used for group headings, Vision and Mission, Values, Team, footer columns, case fact terms, pager direction labels, the stage counter, and the hero foot descriptor. Never put it as an eyebrow above a section heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Fields Rule",
+        "body": "Panels and cards have no resting shadow. Separate surfaces by ground colour or a hairline.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sepal Corner Rule",
+        "body": "New buttons, fields, panels and markers use the diagonal sepal pair. Use the logical properties, never physical corners. No uniform-radius pills and no plain rectangles with borders.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Readable Scene Rule",
+        "body": "A scene may fade text in, but text that stays on screen must hold 4.5:1 at every scroll position. The build breaks this in two places, which are defects and not part of the system: the receded first bloom line (2.98:1), and the inactive stages at .6 opacity (2.90:1).",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** put large fields in burgundy, burgundy-deep or wine, and light sections in paper or petal-1.",
+      "**Do** use gold for the calyx, structure marks, the primary action and emphasis text on burgundy. Use gold-ink when a gold line or number has to sit on a light ground.",
+      "**Do** give every button, field, panel and marker the sepal corner: one diagonal pair of large radii written as `border-start-start-radius` and `border-end-end-radius`.",
+      "**Do** separate rows with 1px hairlines (`rule` on light, `rule-dark` on dark).",
+      "**Do** set headings in Alexandria 300 and use `--fs-display`, `--fs-h1`, `--fs-h2`, `--fs-h3`, `--fs-lead` and `--fs-statement`. Do not invent new sizes.",
+      "**Do** add a `:lang(ar)` line height to every new text style, and keep Arabic letter-spacing at 0.",
+      "**Do** build new illustrations from the y path, the sepal path and the petal function, and drive any motion from a `data-scene` range so the no-JS state shows the finished drawing.",
+      "**Do** keep bracketed client data as visible slots: a gold marker on light, a dashed gold underline on any burgundy ground.",
+      "**Do** write layout in logical properties, and flip anything directional (arrows, wheel order, label sides) in the generator or with `[dir=\"rtl\"]`."
+    ],
+    "donts": [
+      "**Don't** use stock photos, invented client logos or icon-card rows. Don't invent figures, names or testimonials to fill a slot.",
+      "**Don't** set gold text on a light ground, and don't use gold as a section background.",
+      "**Don't** use a cream or neutral grey ground.",
+      "**Don't** use bordered boxes or uniform pill radii for content panels. Panels are filled and sepal-cornered, and rows use hairlines.",
+      "**Don't** add letter-spacing or uppercase to Arabic text.",
+      "**Don't** put a wide-tracked label as an eyebrow above a section heading.",
+      "**Don't** add timed entrance animations below the first viewport. Below the fold, motion comes from scroll position.",
+      "**Don't** add resting shadows to cards or panels."
+    ]
+  }
+}
